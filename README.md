@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/jfpaardoo/jfpaardoo/main/assets/banner.svg?v=4" alt="Juan Felipe Pardo Carrillo — Software Engineer" width="100%" />
+  <img src="https://raw.githubusercontent.com/jfpaardoo/jfpaardoo/main/assets/banner.svg?v=5" alt="Juan Felipe Pardo Carrillo — Software Engineer" width="100%" />
 </div>
 <br/>
 <div align="center">
