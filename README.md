@@ -1,18 +1,14 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/jfpaardoo/jfpaardoo/main/assets/banner.svg?v=5" alt="Juan Felipe Pardo Carrillo — Software Engineer" width="100%" />
+  <img src="https://raw.githubusercontent.com/jfpaardoo/jfpaardoo/main/assets/banner.svg?v=4" alt="Juan Felipe Pardo Carrillo — Software Engineer" width="100%" />
 </div>
 <br/>
 <div align="center">
-**Software Engineer · Full-Stack & IA aplicada**
- 
-Construyo aplicaciones web completas y sistemas de IA, desde el diseño de la API hasta el despliegue.
- 
-<a href="https://www.linkedin.com/in/juan-felipe-pardo-carrillo-bab0a8348/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:jfpardo05@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
- 
+  <h3>Software Engineer · Full-Stack &amp; IA aplicada</h3>
+  <p>Construyo aplicaciones web completas y sistemas de IA, desde el diseño de la API hasta el despliegue.</p>
+  <a href="https://www.linkedin.com/in/juan-felipe-pardo-carrillo-bab0a8348/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:jfpardo05@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <p><b>Ahora mismo:</b> abierto a prácticas y proyectos freelance. Escríbeme a <a href="mailto:jfpardo05@gmail.com">jfpardo05@gmail.com</a>.</p>
 </div>
-> **Ahora mismo:** abierto a prácticas y proyectos freelance. Escríbeme a [jfpardo05@gmail.com](mailto:jfpardo05@gmail.com).
- 
 ---
  
 ## Sobre mí
